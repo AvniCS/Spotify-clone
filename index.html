@@ -1,11 +1,396 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Spotify</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="utility.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
 </head>
+
 <body>
-    
+    <div class="app-layout">
+        <div class="main-content" id="mainContent">
+            <div class="Navbar">
+                <div class="home flex">
+                    <div class="logo"> <img src="assets/logo.svg" class="invert"> </div>
+                    <div class="home2"> <img src="assets/home.svg" class="invert"> </div>
+                    <div class="search" id="searchBox"> 
+                        <img src="assets/search.svg" class="invert">
+                        <input type="text"id="searchInput" placeholder="What do you wanna listen?" />
+                    </div>
+                </div>
+                <div class="login flex">
+                    <div class="install flex"> <img src="assets/install.svg" class="small invert">
+                        <div class="write gap"> Install </div>
+                    </div>
+                    <div class="write gap"> Sign up </div> <button class="design2">Login</button>
+                </div>
+            </div>
+            <div class="container flex">
+                <div class="left border bg-black">
+
+                    <div class="color ">
+                        <div class="library border">
+                            <div class="your">
+                                Your library
+                            </div>
+                            <div class="plus">
+                                <img src="assets/plus.svg" class="right1 invert">
+                            </div>
+                        </div>
+                        <div class="scroll">
+                            <div class="create border ff ">
+                                <b>create your first playlist</b>
+                                <p>It's easy, we'll help you</p>
+                                <button class="design">Create Playlist</button>
+                            </div>
+                            <div class="podcast border ff ">
+                                <b>Let's find some podcast to follow</b>
+                                <p>We'll keep you update on new episodes</p>
+                                <button class="design">Browse Podcasts</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gay">
+                        <div class="gay2">
+                            <div>
+                                <a href="https://www.spotify.com/in-en/legal/" class="footer">
+                                    <span>Legal</span>
+                                </a>
+                            </div>
+
+                            <div>
+                                <a href="https://www.spotify.com/in-en/safetyandprivacy/" class="footer">
+                                    <span>Safety & Privacy Center</span>
+                                </a>
+                            </div>
+                            <div>
+                                <a href="https://www.spotify.com/in-en/legal/privacy-policy/" class="footer">
+                                    <span>Privacy Policy</span>
+                                </a>
+                            </div>
+                            <div>
+                                <a href="https://www.spotify.com/in-en/legal/cookies-policy/" class="footer">
+                                    <span>Cookies</span>
+                                </a>
+                            </div>
+                            <div>
+                                <a href="https://www.spotify.com/in-en/legal/privacy-policy/#s3" class="footer">
+                                    <span>About Ads</span>
+                                </a>
+                            </div>
+                            <div>
+                                <a href="https://www.spotify.com/in-en/accessibility/" class="footer">
+                                    <span>Accessibility</span>
+                                </a>
+                            </div>
+
+                            <div class="eng invert"><button data-testnguage-selection-button" data-encore-ttonSecondary"
+                                    fdprocessedr8vj" class="english"><span aria-hidden="true"
+                                        class="e-91000-button__icon-wrapper"><svg data-encore-on" role="img"
+                                            aria-hidden="true" viewBox="0 0 16 16"
+                                            style="--encore-icon-height: var(--encore-graphic-size-decorative-smaller); --encore-icon-width: var(--encore-graphic-size-decorative-smaller);">
+                                            <path
+                                                d="M8.152 16H8a8 8 0 1 1 .152 0m-.41-14.202c-.226.273-.463.713-.677 1.323-.369 1.055-.626 2.496-.687 4.129h3.547c-.06-1.633-.318-3.074-.687-4.129-.213-.61-.45-1.05-.676-1.323-.194-.235-.326-.285-.385-.296h-.044c-.055.007-.19.052-.391.296M4.877 7.25c.062-1.771.34-3.386.773-4.624q.148-.427.329-.806a6.51 6.51 0 0 0-4.436 5.43zm-3.334 1.5a6.51 6.51 0 0 0 4.436 5.43 8 8 0 0 1-.33-.806c-.433-1.238-.71-2.853-.772-4.624zm4.835 0c.061 1.633.318 3.074.687 4.129.214.61.451 1.05.677 1.323.202.244.336.29.391.297l.044-.001c.06-.01.19-.061.385-.296.226-.273.463-.713.676-1.323.37-1.055.626-2.496.687-4.129zm5.048 0c-.061 1.771-.339 3.386-.772 4.624q-.123.353-.268.674a6.5 6.5 0 0 0 4.071-5.298zm3.031-1.5a6.51 6.51 0 0 0-4.071-5.298q.145.322.268.674c.433 1.238.711 2.853.772 4.624z">
+                                            </path>
+                                        </svg></span>English
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="right border">
+                    <div class="trending">
+                        <h2>Trending Songs</h2>
+                        <div class="card flex" id="trendingSongs">
+                            <div class="card-out " data-index="0">
+                                <div class="img-wrapper">
+                                    <img src="assets/trending/ghrKbAaoge.jpeg" alt="">
+                                    <div class="play-btn">▶</div>
+                                </div>
+                                <div class="card-text">
+                                    <span class="songName">Ghar Kab Aaoge (From "BORDER 2")</span>
+                                    <span class="writers">Anu Malik, Mithoon, Sonu Nigam, Arijit Singh</span>
+                                </div>
+                            </div>
+                            <div class="card-out " data-index="1">
+                                <div class="img-wrapper">
+                                    <img src="assets/trending/s2.jpeg" alt="">
+                                    <div class="play-btn">▶</div>
+                                </div>
+                                <div class="card-text">
+                                    <span class="songName">Raavana Mavandaa (From "Jana Nayagan")</span>
+                                    <span class="writers">Dhana Nyoliwala</span>
+                                </div>
+                            </div>
+                            <div class="card-out " data-index="2">
+                                <div class="img-wrapper">
+                                    <img src="assets/trending/s3.jpeg" alt="">
+                                    <div class="play-btn">▶</div>
+                                </div>
+                                <div class="card-text">
+                                    <span class="songName">Nache Nache (From "The RajaSaab") (Hindi)</span>
+                                    <span class="writers">Bheems Ceciroleo, Baba Sehgal,Ramajogayya Sastry</span>
+                                </div>
+                            </div>
+                            <div class="card-out " data-index="3">
+                                <div class="img-wrapper">
+                                    <img src="assets/trending/s4.jpeg" alt="">
+                                    <div class="play-btn">▶</div>
+                                </div>
+                                <div class="card-text">
+                                    <span class="songName">Gehra Hua</span>
+                                    <span class="writers">Anirudh Ravichander, Vivek</span>
+                                </div>
+                            </div>
+                            <div class="card-out " data-index="4">
+                                <div class="img-wrapper">
+                                    <img src="assets/trending/s5.jpeg" alt="">
+                                    <div class="play-btn">▶</div>
+                                </div>
+                                <div class="card-text">
+                                    <span class="songName">End of Beginning</span>
+                                    <span class="writers">Djo</span>
+                                </div>
+                            </div>
+                            <div class="card-out " data-index="5">
+                                <div class="img-wrapper">
+                                    <img src="assets/trending/s6.jpeg" alt="">
+                                    <div class="play-btn">▶</div>
+                                </div>
+                                <div class="card-text">
+                                    <span class="songName">Aadat (Feat.AP Dhillon)</span>
+                                    <span class="writers">Shakthisree Gopalan</span>
+                                </div>
+                            </div>
+                            <div class="card-out " data-index="6">
+                                <div class="img-wrapper">
+                                    <img src="assets/trending/s7.jpeg" alt="">
+                                    <div class="play-btn">▶</div>
+                                </div>
+                                <div class="card-text">
+                                    <span class="songName">Puthu Mazha (From "Sarvam Maya")</span>
+                                    <span class="writers">Navjot Ahuja</span>
+                                </div>
+                            </div>
+                            <div class="card-out " data-index="7">
+                                <div class="img-wrapper" ">
+                            <img src=" assets/trending/s8.jpeg" alt="">
+                                    <div class="play-btn">▶</div>
+                                </div>
+                                <div class="card-text">
+                                    <span class="songName">Sandese Aate Hai - From "Border"</span>
+                                    <span class="writers">Sonu Nigam, Roop Kumar Rathod</span>
+                                </div>
+                            </div>
+                            <div class="card-out " data-index="8">
+                                <div class="img-wrapper" ">
+                            <img src=" assets/trending/s9.jpeg" alt="">
+                                    <div class="play-btn">▶</div>
+                                </div>
+                                <div class="card-text">
+                                    <span class="songName">Seet Lehar</span>
+                                    <span class="writers">Yo Yo Honey Singh, AP Dhillon</span>
+                                </div>
+                            </div>
+                            <div class="card-out " data-index="9">
+                                <div class="img-wrapper">
+                                    <img src="assets/trending/s10.jpeg" alt="">
+                                    <div class="play-btn">▶</div>
+                                </div>
+                                <div class="card-text">
+                                    <span class="songName">Khat</span>
+                                    <span class="writers">Mausqui</span>
+                                </div>
+                            </div>
+                            <div class="card-out ">
+                                <div class="img-wrapper" ">
+                            <img src=" assets/trending/s11.jpeg" alt="">
+                                    <div class="play-btn">▶</div>
+                                </div>
+                                <div class="card-text">
+                                    <span class="songName">Unko Bhi Humse Mohobat Ho | उनको भी हमसे मोहब्बत हो</span>
+                                    <span class="writers">Chaar Diwaari, Sanjith Hegde</span>
+                                </div>
+                            </div>
+                            <div class="card-out ">
+                                <div class="img-wrapper">
+                                    <img src="assets/trending/s12.jpeg" alt="">
+                                    <div class="play-btn">▶</div>
+                                </div>
+                                <div class="card-text">
+                                    <span class="songName">Inthalo Ennenni Vinthalo Male</span>
+                                    <span class="writers">Shashwat Sachdev, Arijit Singh, Irshad Kamil, Armaan
+                                        Khan</span>
+                                </div>
+                            </div>
+                            <div class="card-out ">
+                                <div class="img-wrapper">
+                                    <img src="assets/trending/s13.jpeg" alt="">
+                                    <div class="play-btn">▶</div>
+                                </div>
+                                <div class="card-text">
+                                    <span class="songName">Tim Tim</span>
+                                    <span class="writers">Mitta Ror, Swara Verma</span>
+                                </div>
+                            </div>
+                            <div class="card-out ">
+                                <div class="img-wrapper">
+                                    <img src="assets/trending/s14.jpeg" alt="">
+                                    <div class="play-btn">▶</div>
+                                </div>
+                                <div class="card-text">
+                                    <span class="songName">Dacoit Kannepettaro Mix (From "Dacoit")</span>
+                                    <span class="writers">Atif Aslam, Shreya Ghoshal</span>
+                                </div>
+                            </div>
+                            <div class="card-out ">
+                                <div class="img-wrapper">
+                                    <img src="assets/trending/s15.jpeg" alt="">
+                                    <div class="play-btn">▶</div>
+                                </div>
+                                <div class="card-text">
+                                    <span class="songName">Sheesha</span>
+                                    <span class="writers">Naseebo Lal</span>
+                                </div>
+                            </div>
+                            <div class="card-out ">
+                                <div class="img-wrapper">
+                                    <img src="assets/trending/s16.jpeg" alt="">
+                                    <div class="play-btn">▶</div>
+                                </div>
+                                <div class="card-text">
+                                    <span class="songName">Hopeless</span>
+                                    <span class="writers">JVKE</span>
+                                </div>
+                            </div>
+                            <div class="card-out ">
+                                <div class="img-wrapper">
+                                    <img src="assets/trending/s17.jpeg" alt="">
+                                    <div class="play-btn">▶</div>
+                                </div>
+                                <div class="card-text">
+                                    <span class="songName">Let Me Love You</span>
+                                    <span class="writers">Justin Bieber</span>
+                                </div>
+                            </div>
+                            <div class="card-out ">
+                                <div class="img-wrapper">
+                                    <img src="assets/trending/s18.jpeg" alt="">
+                                    <div class="play-btn">▶</div>
+                                </div>
+                                <div class="card-text">
+                                    <span class="songName">Espresso</span>
+                                    <span class="writers">Sabrina Carpenter</span>
+                                </div>
+                            </div>
+                            <div class="card-out ">
+                                <div class="img-wrapper">
+                                    <img src="assets/trending/s19.jpeg" alt="">
+                                    <div class="play-btn">▶</div>
+                                </div>
+                                <div class="card-text">
+                                    <span class="songName">Meri Zindagi Hai Tu</span>
+                                    <span class="writers">Jubin Nautiyal</span>
+                                </div>
+                            </div>
+                            <div class="card-out ">
+                                <div class="img-wrapper">
+                                    <img src="assets/trending/s20.jpeg" alt="">
+                                    <div class="play-btn">▶</div>
+                                </div>
+                                <div class="card-text">
+                                    <span class="songName">Teri Meri Kahani</span>
+                                    <span class="writers">Atif Aslam</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="popularArtish">
+                        <h2>Popular Artists</h2>
+                        <div class="circular">
+                            <div class="artist"><img src="assets/popular/pritam.jpeg" alt="">
+                                <div class="artist-text">
+                                    <span class="ArtistName">Pritam</span>
+                                    <span class="Artish">artist</span>
+                                </div>
+                            </div>
+                            <div class="artist"><img src="assets/popular/ARrehman.jpeg" alt="">
+                                <div class="artist-text">
+                                    <span class="ArtistName">A.R.Rahman</span>
+                                    <span class="Artish">artist</span>
+                                </div>
+                            </div>
+                            <div class="artist"><img src="assets/popular/arijitSingh.jpeg" alt="">
+                                <div class="artist-text">
+                                    <span class="ArtistName">Arijit Singh</span>
+                                    <span class="Artish">artist</span>
+                                </div>
+                            </div>
+                            <div class="artist"><img src="assets/popular/atifAslam.jpeg" alt="">
+                                <div class="artist-text">
+                                    <span class="ArtistName">Atif Aslam</span>
+                                    <span class="Artish">artist</span>
+                                </div>
+                            </div>
+                            <div class="artist"><img src="assets/popular/shekhar.jpeg" alt="">
+                                <div class="artist-text">
+                                    <span class="ArtistName">Shekhar Rana</span>
+                                    <span class="Artish">artist</span>
+                                </div>
+                            </div>
+                            <div class="artist"><img src="assets/popular/honey.jpeg" alt="">
+                                <div class="artist-text">
+                                    <span class="ArtistName">Honey Singh</span>
+                                    <span class="Artish">artist</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--<div class="footer2 border">
+            <div data-testgnup-bar" class="flex">
+                <div>
+                    <p>Preview of Spotify</p>
+                    <p class="Preview2">Sign up to get unlimited songs and podcasts with occasional ads. No credit
+                        card
+                        needed.</p>
+                </div>
+                <div class="signupfr">
+                    <button data-encore-ttonPrimary" class="signupfr1">
+                        <span>Sign up for free</span>
+                    </button>
+                </div>
+            </div>
+        </div>-->
+        </div>
+        <aside class="now-playing" id="nowPlaying">
+            <img id="nowCover" />
+            <h3 id="nowTitle"></h3>
+            <p id="nowArtist"></p>
+            <div class="player-controls">
+                <button id="prevBtn">⏮</button>
+                <button id="playPauseBtn">▶</button>
+                <button id="nextBtn">⏭</button>
+            </div>
+            <div class="progress-container">
+                <span id="currentTime">0:00</span>
+
+                <input type="range" id="progressBar" value="0" min="0" step="1" />
+
+                <span id="duration">0:00</span>
+            </div>
+
+
+        </aside>
+    </div>
+
+    <script src="songs.js"></script>
+    <script src="script.js"></script>
 </body>
+
 </html>
